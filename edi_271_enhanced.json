@@ -874,7 +874,7 @@
                 "name": "javascript",
                 "args": [
                   {
-                    "const": "bht03 ? bht03.indexOf('READ-ONLY') !== -1 : false"
+                    "const": "bht03 ? bht03.indexOf('READ_ONLY') !== -1 : false"
                   },
                   {
                     "const": "bht03"
